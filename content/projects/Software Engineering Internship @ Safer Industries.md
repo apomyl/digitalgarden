@@ -1,18 +1,21 @@
 ---
 publish: true
 created: 2026-11-01T16:22:46.769Z
-modified: 2026-11-01T17:11:27.146Z
+modified: 2026-12-08T13:19:03.948Z
 tags:
   - project
 ---
 
 > [!garden]
 >
-> I completed my internship at [Safer Industries](https://linktr.ee/saferindustries) throughout the summer of 2026, working on a full-stack prototype for a notes application, with a focus on innovation, automation and speed.
+> I completed my internship at [Safer Industries](https://linktr.ee/saferindustries) throughout the summer of 2026, working on a prototype for a notes application integrated within a larger learning platform, with a focus on innovation, automation and speed.
+
+**Key Skills:** Communication, Innovation, Prototyping
+**Languages/Tech:** Next.js, Python, FastAPI, NLP
 
 > [!tldr] Technical Implementation
 >
-> The basic idea of the application was to treat each note as atomic and automatically link it with others, organise the notes in a helpful way to support learning / the building ideas. Aimed not to use LLMs and have everything running locally for privacy.
+> The basic idea of the application was to treat each note as atomic and automatically link it with others, organise the notes in a helpful way to support learning and building ideas. Aimed not to use LLMs and have everything running locally for privacy.
 >
 > **Frontend**
 >

@@ -16,28 +16,22 @@ tags:
 
 ###### Reading:
 
-- [[literature/Papers/Preparing for the Intelligence Explosion.md|Preparing for the Intelligence Explosion]]
-- [[literature/Papers/The Alignment Problem from a Deep Learning Perspective.md|The Alignment Problem from a Deep Learning Perspective]]
-- [[literature/Papers/Applications and Techniques for Fast Machine Learning in Science.md|Applications and Techniques for Fast Machine Learning in Science]]
-- [[literature/Papers/Equality of Opportunity in Supervised Learning.md|Equality of Opportunity in Supervised Learning]]
+```dataview
+LIST
+FROM #aisafety OR #ai-research AND #scientific-papers
+SORT file.ctime ASC
+```
 
 ###### Courses:
 
-- [[ai-safety/BlueDot Future of AI Course.md|BlueDot Future of AI Course]]
+```dataview
+LIST
+FROM #aisafety AND #course 
+SORT file.ctime ASC
+```
 
 ###### All notes tagged AI Safety:
 
-- [[maps-of-content/AI Safety and Research.md|AI Safety and Research]]
-- [[literature/Articles/How to get into AI safety in 3 months.md|How to get into AI safety in 3 months]]
-- [[literature/Papers/Preparing for the Intelligence Explosion.md|Preparing for the Intelligence Explosion]]
-- [[ai-safety/AI Alignment.md|AI Alignment]]
-- [[ai-safety/Artificial General Intelligence (AGI).md|Artificial General Intelligence (AGI)]]
-- [[literature/Papers/The Alignment Problem from a Deep Learning Perspective.md|The Alignment Problem from a Deep Learning Perspective]]
-- [[ai-safety/William MacAskill.md|William MacAskill]]
-- [[ai-safety/Effective Altruism.md|Effective Altruism]]
-- [[literature/Articles/Anthropic’s IPO and Why You Don't Hate Effective Altruism Enough.md|Anthropic’s IPO and Why You Don't Hate Effective Altruism Enough]]
-- [[literature/Articles/Effective Altruism Is a Dangerous Cult – Here's Why.md|Effective Altruism Is a Dangerous Cult – Here's Why]]
-- [[ai-safety/BlueDot Future of AI Course.md|BlueDot Future of AI Course]]
-- [[ai-safety/Vending-Bench.md|Vending-Bench]]
-- [[ai-safety/Recursive Self-Improvement.md|Recursive Self-Improvement]]
-- [[literature/Papers/Equality of Opportunity in Supervised Learning.md|Equality of Opportunity in Supervised Learning]]
+```dataview
+LIST FROM #aisafety SORT file.ctime ASC
+```
