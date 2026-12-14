@@ -2,7 +2,7 @@
 publish: true
 title: apostolos' garden
 created: 2026-10-15T14:01:11.839Z
-modified: 2026-11-02T15:23:04.646Z
+modified: 2026-12-14T17:30:34.835Z
 tags:
   - MOC
 ---
@@ -27,7 +27,7 @@ Topics of Interest:
 
 - [[AI Safety and Research]]
 - [[Personal Knowledge Management]]
-- [[Game Design]]
+- [[Game Development]]
 
 University Topics:
 
