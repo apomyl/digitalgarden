@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-18T14:07:47.337Z
-modified: 2026-10-26T20:14:04.416Z
+modified: 2026-12-29T12:38:48.437Z
 tags:
   - intelligentagents
   - school
@@ -38,7 +38,7 @@ $C(sbj, obj, ant, con)$
 >
 > - DECLARE - announces a fact
 
-![[media/Intelligent Agents Lecture 2026-09-29-1790687964211.webp]]
+![[images/Intelligent Agents Lecture 2026-09-29-1790687964211.webp]]
 
 #### References/Relevant
 

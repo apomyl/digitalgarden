@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-21T12:03:51.670Z
-modified: 2026-10-26T13:41:06.699Z
+modified: 2026-12-29T12:39:03.957Z
 tags:
   - intelligentagents
   - game-theory
@@ -22,7 +22,7 @@ tags:
 > - $\mu : S \to [0, 1]$ - initial state distribution
 
 Example:
-![[media/Stochastic Games-1792589934626.webp|400]]
+![[images/Stochastic Games-1792589934626.webp|400]]
 
 - each state can be viewed as a [[Normal-Form Games|normal-form game]]
 - this is a general-sum game - [[Reward Functions]]

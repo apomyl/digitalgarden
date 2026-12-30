@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-30T13:02:55.080Z
-modified: 2026-10-29T14:24:12.072Z
+modified: 2026-12-29T12:38:41.520Z
 tags:
   - school
   - machinelearning
@@ -24,7 +24,7 @@ tags:
 >
 > This way, each layer is making incremental changes instead of starting from scratch, and if no improvement can be made, it will return the identity, so no degradation will occur.
 >
-> ![[media/Deep Residual Learning for Image Recognition-1793283065412.webp]]
+> ![[Deep Residual Learning for Image Recognition-1793283065412.webp]]
 
 #### References
 

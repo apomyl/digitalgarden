@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-21T11:09:33.098Z
-modified: 2026-10-21T11:14:46.880Z
+modified: 2026-12-29T12:38:58.955Z
 tags:
   - intelligentagents
   - school
@@ -16,7 +16,7 @@ tags:
 
 > [!tldr] Social Interaction Framework
 >
-> ![[media/Intelligent Agents Lecture 2026-09-29-1790689709924.webp|662]]
+> ![[Intelligent Agents Lecture 2026-09-29-1790689709924.webp|662]]
 >
 > - [[Norms in Agent Systems|Norms]]
 > - [[Argumentation]]

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - SPE
 created: 2026-10-20T12:12:46.047Z
-modified: 2026-10-20T12:51:48.287Z
+modified: 2026-12-29T12:39:03.959Z
 tags:
   - intelligentagents
   - game-theory
@@ -21,7 +21,7 @@ Can find it through [[Backward Induction]]
 
 ###### Example of empty threat:
 
-![[media/Intelligent Agents Lecture 2026-10-13-_-_-1-1792498574523.webp|292]]
+![[images/Intelligent Agents Lecture 2026-10-13-_-_-1-1792498574523.webp|292]]
 For this game tree, a normal payoff matrix would produce 2 NE:
 
 - (Enter, Accommodate)

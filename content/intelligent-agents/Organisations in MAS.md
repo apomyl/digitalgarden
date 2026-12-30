@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-19T11:04:51.892Z
-modified: 2026-10-26T17:13:51.044Z
+modified: 2026-12-29T12:39:02.223Z
 tags:
   - intelligentagents
   - school
@@ -21,7 +21,7 @@ tags:
 \- Blackboard - agents read and write a shared state
 \- Federation - semi-autonomous groups (two-tier hybrid of autonomous groups with a designated facilitator who coordinates with other groups)
 
-![[media/Organisations in MAS-1792408374793.webp]]
+![[images/Organisations in MAS-1792408374793.webp]]
 
 > [!bug] [[Communication in Agent Systems|Communication]] cost vs robustness
 > We can use different organisational topologies for how nodes are connected, each comes with different trade-offs, we are trying to balance no. of messages and robustness.

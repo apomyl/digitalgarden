@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-21T17:55:41.478Z
-modified: 2026-10-26T20:28:43.259Z
+modified: 2026-12-29T12:39:03.953Z
 tags:
   - intelligentagents
   - school
@@ -18,6 +18,6 @@ tags:
 
 > [!bug] Where it falls short
 > Q-learning maintains a giant lookup table of all $Q(s,a)$ values, for huge state spaces this isn't feasible so we train a neural network to estimate the values in [[Deep Q-Network (DQN)]].
-> ![[media/Q-learning-1793031527780.webp]]
+> ![[images/Q-learning-1793031527780.webp]]
 
 #### References

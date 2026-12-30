@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-20T09:39:36.181Z
-modified: 2026-10-20T09:42:49.443Z
+modified: 2026-12-29T12:38:50.105Z
 tags:
   - intelligentagents
   - school
@@ -19,7 +19,7 @@ tags:
 >
 > - All subsequent nodes use this value and consult their own UTIL tables to see what their optimal choice is based on the parent value and then pass a VALUE message downwards themselves
 
-![[media/DPOP Algorithm-1792489296285.webp|412]]
+![[DPOP Algorithm-1792489296285.webp|412]]
 
 #### References
 

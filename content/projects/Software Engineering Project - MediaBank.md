@@ -3,7 +3,7 @@ publish: true
 aliases:
   - SEP Project
 created: 2026-10-15T14:09:40.412Z
-modified: 2026-10-18T16:36:23.413Z
+modified: 2026-12-29T12:39:03.974Z
 tags:
   - school
   - project
@@ -28,4 +28,4 @@ The diagram below braeks down the tech stack used to implement the project.
 
 #### Conference Poster
 
-![[media/MediaBank Celebration Day Poster.pdf]]
+![[images/MediaBank Celebration Day Poster.pdf]]

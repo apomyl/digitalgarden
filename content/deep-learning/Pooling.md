@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-29T12:16:38.527Z
-modified: 2026-10-29T12:19:15.990Z
+modified: 2026-12-29T12:38:39.885Z
 tags:
   - deeplearning
   - school
@@ -15,7 +15,7 @@ tags:
 > - Summarizes values within the region (e.g., max or average)
 > - Helps reduce computation and control overfitting
 
-![[media/Pooling-1793276335416.webp|336]]
+![[images/Pooling-1793276335416.webp|336]]
 
 #### References
 

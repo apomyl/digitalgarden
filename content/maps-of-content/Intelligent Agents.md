@@ -105,9 +105,9 @@ tags:
 
 ###### Literature:
 
-- [[literature/Papers/Is it an agent or just a program?.md|Is it an agent or just a program?]]
-- [[literature/Papers/BDI Agents From Theory to Practice.md|BDI Agents From Theory to Practice]]
-- [[literature/Papers/Norms as a Basis for Governing Sociotechnical Systems Extended Abstract.md|Norms as a Basis for Governing Sociotechnical Systems Extended Abstract]]
-- [[literature/Papers/Agent Communication Languages Rethinking the Principles.md|Agent Communication Languages Rethinking the Principles]]
-- [[literature/Papers/A Social Semantics for Agent Communication Languages.md|A Social Semantics for Agent Communication Languages]]
-- [[literature/Papers/A Scalable Method for Multiagent Constraint Optimization.md|A Scalable Method for Multiagent Constraint Optimization]]
+- [[media/Papers/Is it an agent or just a program?.md|Is it an agent or just a program?]]
+- [[media/Papers/BDI Agents From Theory to Practice.md|BDI Agents From Theory to Practice]]
+- [[media/Papers/Norms as a Basis for Governing Sociotechnical Systems Extended Abstract.md|Norms as a Basis for Governing Sociotechnical Systems Extended Abstract]]
+- [[media/Papers/Agent Communication Languages Rethinking the Principles.md|Agent Communication Languages Rethinking the Principles]]
+- [[media/Papers/A Social Semantics for Agent Communication Languages.md|A Social Semantics for Agent Communication Languages]]
+- [[media/Papers/A Scalable Method for Multiagent Constraint Optimization.md|A Scalable Method for Multiagent Constraint Optimization]]

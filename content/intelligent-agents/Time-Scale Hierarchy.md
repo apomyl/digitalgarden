@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-26T20:43:13.457Z
-modified: 2026-10-26T20:47:03.604Z
+modified: 2026-12-29T12:39:03.963Z
 tags:
   - intelligentagents
   - school
@@ -16,6 +16,6 @@ tags:
 | Execution / Monitoring |     Seconds     | Checking intention validity & reconsidering plans | Goal-progress checks                                     |
 | Reactive               |  Milliseconds   | Collision avoidance & emergency override          | Reflexive condition-action rules                         |
 
-![[media/Time-Scale Hierarchy-1793047440098.webp|345]]
+![[images/Time-Scale Hierarchy-1793047440098.webp|345]]
 
 #### References

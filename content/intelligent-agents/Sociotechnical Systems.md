@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-17T17:13:12.949Z
-modified: 2026-10-26T13:31:12.337Z
+modified: 2026-12-29T12:39:03.955Z
 tags:
   - intelligentagents
   - school
@@ -30,7 +30,7 @@ Two key principles are followed for adaptation:
 ##### Conceptual Model of STS
 
 > [!summary] Model from [[Norms as a Basis for Governing Sociotechnical Systems Extended Abstract|paper]]
-> ![[media/Sociotechnical Systems-1792264588407.webp|403]]
+> ![[images/Sociotechnical Systems-1792264588407.webp|403]]
 >
 > Elements of a role façade
 >
@@ -42,7 +42,7 @@ Two key principles are followed for adaptation:
 >   - e.g. a teacher is required to help students upon request
 > - [[Normative Concepts]]
 
-![[media/Sociotechnical Systems and Social Norms-1790672935291.webp|569]]
+![[images/Sociotechnical Systems and Social Norms-1790672935291.webp|569]]
 (Figure from lectures)
 
 #### References

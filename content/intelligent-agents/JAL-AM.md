@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-21T19:22:26.016Z
-modified: 2026-10-26T19:38:53.065Z
+modified: 2026-12-29T12:38:53.882Z
 tags:
   - intelligentagents
   - machinelearning
@@ -24,7 +24,7 @@ tags:
 >
 > Similarly because the other agents are accounted for, it learns what rewards are based on its own contributions, however the [[Joint Action and Policy|Joint Action]] space is too large so the sample isn't all inclusive and perfect.
 
-![[media/JAL-AM-1792610885598.webp]]
+![[images/JAL-AM-1792610885598.webp]]
 
 > [!tldr] The JAL-AM Algorithm (3 Steps)
 >

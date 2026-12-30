@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-25T11:44:33.212Z
-modified: 2026-10-25T14:50:45.528Z
+modified: 2026-12-29T12:38:22.095Z
 tags:
   - deeplearning
   - school
@@ -32,7 +32,7 @@ tags:
 >
 > [[Theoretical Metrics for Optimizer Convergence]]
 >
-> ![[media/Classical Momentum-1792939836725.webp]]
+> ![[images/Classical Momentum-1792939836725.webp]]
 
 This can be sped up for all terrain with [[Nesterov Accelerated Gradient]]
 

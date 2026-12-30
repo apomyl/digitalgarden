@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-17T19:24:46.797Z
-modified: 2026-10-26T20:13:43.778Z
+modified: 2026-12-29T12:38:57.207Z
 tags:
   - intelligentagents
   - school
@@ -19,7 +19,7 @@ tags:
 > - antecedent - the triggering condition
 > - consequent - the goal
 >
-> ![[media/Normative Concepts-1792265314123.webp|418x237]]
+> ![[images/Normative Concepts-1792265314123.webp|418x237]]
 >
 > Example: In an online bookstore (**Context**), the seller (**Subject**) is obligated to the buyer (**Object**) to dispatch the order (**Consequent**) once payment is received (**Antecedent**)
 
@@ -58,14 +58,14 @@ tags:
 
 ##### Norm Lifecycle
 
-![[media/Sociotechnical Systems and Social Norms-1790674406151.webp]]
+![[images/Sociotechnical Systems and Social Norms-1790674406151.webp]]
 
 Rule exists for a certain antecedent, if that doesn't come about it expires or it could be satisfied before it comes about. When antecedent comes about, norm is in force, which then can be satisfied or violated, it can also be suspended and resumed at any point.
 
 Lifecycle for prohibition:
-![[media/Normative Concepts-1793045503106.webp|551]]
+![[images/Normative Concepts-1793045503106.webp|551]]
 
 Lifecycle for authorisation:
-![[media/Normative Concepts-1793045514145.webp|551]]
+![[images/Normative Concepts-1793045514145.webp|551]]
 
 #### References

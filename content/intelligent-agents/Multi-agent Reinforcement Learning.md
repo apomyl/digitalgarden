@@ -3,7 +3,7 @@ publish: true
 aliases:
   - MARL
 created: 2026-10-21T18:03:42.739Z
-modified: 2026-10-26T19:24:09.294Z
+modified: 2026-12-29T12:38:55.438Z
 tags:
   - intelligentagents
   - machinelearning
@@ -37,6 +37,6 @@ Three ways to deal with the challenges:
 | **JAL-AM** _(the middle ground)_ | **partly**       | **helps**                     | $\times$               |
 
 We can apply both [[Central Q-Learning|central]] and [[Independent Q-Learning|independent]] learning to [[Q-learning]] and compare to JAL-AM
-![[media/Multi-agent Reinforcement Learning-1792610943238.webp]]
+![[images/Multi-agent Reinforcement Learning-1792610943238.webp]]
 
 #### References

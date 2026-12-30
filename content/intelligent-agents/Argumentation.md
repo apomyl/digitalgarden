@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-18T14:38:28.325Z
-modified: 2026-10-18T16:34:16.744Z
+modified: 2026-12-29T12:38:46.393Z
 tags:
   - intelligentagents
   - school
@@ -12,15 +12,15 @@ tags:
 
 > [!tldr] Toulmin's Model for Argumentation
 >
-> ![[media/Argumentation-1792334668250.webp|392x294]]
+> ![[Argumentation-1792334668250.webp|392x294]]
 >
-> ![[media/Argumentation-1792334658567.webp]]
+> ![[Argumentation-1792334658567.webp]]
 
 > [!tldr] Dung's Abstract Argumentation Framework
 >
 > Focus on "who attacks whom"
 >
-> ![[media/Argumentation-1792335215274.webp]]
+> ![[Argumentation-1792335215274.webp]]
 
 #### References
 

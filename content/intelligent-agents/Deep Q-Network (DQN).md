@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-26T16:09:27.535Z
-modified: 2026-10-26T16:51:57.136Z
+modified: 2026-12-29T12:38:52.139Z
 tags:
   - intelligentagents
   - school
@@ -13,7 +13,7 @@ tags:
 > We feed the current state $s$ into our network $\theta$ to get estimates for all actions $Q_{\theta}(s,a_{1}), Q_{\theta}(s,a_{2}),\dots$
 
 > [!tldr] Training Loop
-> ![[media/Deep Q-Network (DQN)-1793031728756.webp]]
+> ![[images/Deep Q-Network (DQN)-1793031728756.webp]]
 >
 > 1. Use [[ε-Greedy]] to choose action from current outputs of network $Q_{\theta}$
 > 2. After taking an action $a$ store the tuple $(s,a,r,s')$ into Replay Buffer $\mathcal{D}$

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-23T11:01:39.593Z
-modified: 2026-10-29T10:58:36.352Z
+modified: 2026-12-29T12:38:26.332Z
 tags:
   - deeplearning
   - school
@@ -27,8 +27,8 @@ tags:
 > - [[Mixup]]
 > - [[Cutmix]]
 
-![[media/Data Augmentation-1793271038576.webp|700]]
+![[images/Data Augmentation-1793271038576.webp|700]]
 
-![[media/Data Augmentation-1793271077335.webp]]
+![[images/Data Augmentation-1793271077335.webp]]
 
 #### References

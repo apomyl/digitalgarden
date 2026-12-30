@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-20T10:03:40.418Z
-modified: 2026-10-26T15:45:17.019Z
+modified: 2026-12-29T12:39:03.961Z
 tags:
   - intelligentagents
   - school
@@ -30,7 +30,7 @@ tags:
 > - Sequential games - [[Backward Induction]] to find [[Subgame Perfect Equilibrium|SPE]]
 > - [[Extensive-Form Games]] - sequential game with tree node states
 
-![[media/Intelligent Agents Lecture 2026-10-13-1791889948324.webp|700]]
+![[images/Intelligent Agents Lecture 2026-10-13-1791889948324.webp|700]]
 
 ## Game Theory Taxonomy
 

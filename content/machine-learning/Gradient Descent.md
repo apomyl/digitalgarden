@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Stochastic Gradient Descent
 created: 2026-09-22T16:30:08.680Z
-modified: 2026-10-25T13:56:44.511Z
+modified: 2026-12-29T12:39:03.972Z
 tags:
   - school
   - deeplearning
@@ -13,7 +13,7 @@ tags:
 > [!garden] Gradient Descent
 > A method used to find the minimum of [[Cost Functions]] (objective function) by moving towards the direction of "steepest descent" – where the slope/gradient is descending fastest. Adjust weights using [[Delta Rule]]
 >
-> ![[media/Gradient Descent-1790188104072.webp|634x404]]
+> ![[images/Gradient Descent-1790188104072.webp|634x404]]
 
 > [!definition] Determistic Gradient Descent
 > Computes the gradient of the cost function w.r.t. to the parameters θ for the entire training dataset:
@@ -34,7 +34,7 @@ tags:
 
 This is what happens when a model is "learning": it is continuously minimising the cost function to optimise the parameters, weights and biases.
 
-![[media/Gradient Descent-1790188627420.webp]]
+![[images/Gradient Descent-1790188627420.webp]]
 
 > [!eg] [[Linear Regression]] using (Deterministic) [[Gradient Descent]]
 >
